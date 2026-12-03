@@ -1,0 +1,7 @@
+.git
+.gitignore
+*.md
+*.tar.gz
+*.test
+auction
+coverage.out

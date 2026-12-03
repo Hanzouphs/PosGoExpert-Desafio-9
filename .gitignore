@@ -1,0 +1,4 @@
+/auction
+*.exe
+*.test
+coverage.out
